@@ -1,0 +1,8 @@
+
+  MCP Servers:
+
+  Name             Transport                      Tools        Status    
+  ──────────────── ────────────────────────────── ──────────── ──────────
+  composio         https://connect.composio....   2 selected   ✓ enabled
+  api-anything     /usr/bin/npx -y api-anyth...   all          ✓ enabled
+
