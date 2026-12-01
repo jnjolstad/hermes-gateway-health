@@ -1,0 +1,3 @@
+ActiveState=failed
+ActiveEnterTimestamp=Mon 2026-11-30 09:25:56 CET
+MainPID=0
