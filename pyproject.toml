@@ -1,0 +1,9 @@
+[project]
+name = "hermes-gateway-health"
+version = "0.1.0"
+description = "Read-only health reporter for the Hermes gateway systemd user service"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+gwhealth = "gwhealth.cli:console_main"
